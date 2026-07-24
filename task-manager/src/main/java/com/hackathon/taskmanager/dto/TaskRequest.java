@@ -3,8 +3,8 @@ package com.hackathon.taskmanager.dto;
 import com.hackathon.taskmanager.model.TaskPriority;
 import com.hackathon.taskmanager.model.TaskStatus;
 
-import javax.validation.constraints.NotBlank;
-import javax.validation.constraints.Size;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
 import java.time.LocalDateTime;
 
 public class TaskRequest {
